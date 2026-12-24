@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:33:56.626Z",
+  "generated_at": "2026-12-24T05:51:49.365Z",
   "items": {
     "math:10": {
       "kind": "math",
@@ -166,6 +166,17 @@
       "path": "math/0058-policy-gradient-theorem-and-reinforce",
       "first_solved_at": "2026-12-24T05:33:46.472Z",
       "last_pushed_at": "2026-12-24T05:33:55.800Z"
+    },
+    "math:59": {
+      "kind": "math",
+      "id": "59",
+      "title": "Advantage and Generalized Advantage Estimation",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/59",
+      "path": "math/0059-advantage-and-generalized-advantage-estimation",
+      "first_solved_at": "2026-12-24T05:51:48.626Z",
+      "last_pushed_at": "2026-12-24T05:51:48.626Z"
     }
   }
 }
