@@ -16,8 +16,7 @@ def activation(x):
         - Must be deterministic
     '''
     # TODO: Implement your activation function
-    return np.maximum(np.zeros_like(x),x)
     
-    result = None  # Replace with your activation
+    result = np.minimum(np.zeros_like(x),-x)  # Replace with your activation
     
     return result
