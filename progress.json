@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:51:49.365Z",
+  "generated_at": "2026-12-25T04:39:31.028Z",
   "items": {
     "math:10": {
       "kind": "math",
@@ -177,6 +177,19 @@
       "path": "math/0059-advantage-and-generalized-advantage-estimation",
       "first_solved_at": "2026-12-24T05:51:48.626Z",
       "last_pushed_at": "2026-12-24T05:51:48.626Z"
+    },
+    "lab:9": {
+      "kind": "lab",
+      "id": "9",
+      "title": "Design Your Own Activation Function",
+      "difficulty": "easy",
+      "category": "Activation Functions",
+      "url": "https://www.deep-ml.com/labs/9",
+      "path": "labs/0009-design-your-own-activation-function",
+      "first_solved_at": "2026-12-25T04:39:29.852Z",
+      "last_pushed_at": "2026-12-25T04:39:29.852Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }
